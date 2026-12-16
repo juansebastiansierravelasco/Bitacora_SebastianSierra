@@ -41,7 +41,7 @@ Aprendí que el liderazgo no depende de tener un cargo o una autoridad dentro de
 
 ## ¿Cómo lo apliqué?
 
-Durante la actividad reflexioné sobre mi estilo de liderazgo y obtuve como resultado un estilo democrático. Lo relacioné con una experiencia que tuve durante un proyecto de Ingeniería Electrónica, en el que trabajé junto con un compañero. Compartimos ideas, identificamos nuestras fortalezas y debilidades y nos apoyamos durante el desarrollo del proyecto. Gracias a la comunicación y al trabajo conjunto logramos completar una actividad complicada y nuestro director de proyecto quedó satisfecho con el resultado.
+Durante la actividad  habia que hacer una torre mas grnade pero tuve que ser otro tipo de lider que no ayudaba no me gusto me parece mal un lider asi luego hacer su  estilo de liderazgo y obtuve como resultado un estilo democrático.esto me recordo a una experiencia que tuve durante un proyecto de Ingeniería Electrónica, en el que trabajé junto con un compañero. Compartimos ideas, identificamos nuestras fortalezas y debilidades y nos apoyamos durante el desarrollo del proyecto. Gracias a la comunicación y al trabajo conjunto logramos completar una actividad complicada y nuestro director de proyecto quedó satisfecho con el resultado.
 
 ## ¿A qué me comprometo?
 
@@ -64,6 +64,10 @@ Además, entendí que trabajar en equipo implica reconocer nuestras fortalezas y
 Durante la actividad de clase asumí el rol de Desarrollador, por lo que reflexioné sobre la importancia de cumplir con las tareas asignadas por el scrum master, aportardo ideas y colaborando con los demás integrantes para alcanzar el objetivo del equipo. Comprendí que, aunque cada persona tenga una función diferente, todos debemos trabajar de manera coordinada y apoyarnos cuando se presentan dificultades.
 
 También reflexioné sobre las habilidades que puedo aportar a un equipo y los aspectos personales que necesito mejorar.
+
+## ¿A qué me comprometo? 
+
+Me comprometo a participar activamente en el equipo, aportar mis ideas y conocimientos como desarrollador, escuchar las opiniones de mis compañeros y brindarles apoyo cuando tengan alguna dificultad. También trabajaré en superar mi timidez para expresar mis ideas con mayor confianza y aprenderé a manejar mejor mis emociones cuando tengamos poco tiempo para terminar una actividad. Procuraré mantener la calma, comunicar las dificultades y buscar soluciones junto con el equipo para cumplir con los objetivos propuestos
 
 
 
