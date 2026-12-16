@@ -2,7 +2,7 @@
 ## Preparación para la Etapa Productiva
 
 **Programa:** Técnico Laboral en Desarrollo de Software  
-**Periodo:** 4 al 17 de diciembre de 2026
+**Periodo:** 4 al 15 de diciembre de 2026
 
 ## 🎯 Objetivo
 
