@@ -43,5 +43,9 @@ Aprendí que el liderazgo no depende de tener un cargo o una autoridad dentro de
 
 Durante la actividad reflexioné sobre mi estilo de liderazgo y obtuve como resultado un estilo democrático. Lo relacioné con una experiencia que tuve durante un proyecto de Ingeniería Electrónica, en el que trabajé junto con un compañero. Compartimos ideas, identificamos nuestras fortalezas y debilidades y nos apoyamos durante el desarrollo del proyecto. Gracias a la comunicación y al trabajo conjunto logramos completar una actividad complicada y nuestro director de proyecto quedó satisfecho con el resultado.
 
+## ¿A qué me comprometo?
+
+Me comprometo a tomar la iniciativa cuando sea necesario, escuchar las opiniones de mis compañeros, aportar ideas y promover la participación de todos para alcanzar los objetivos del equipo.
+
 
 
