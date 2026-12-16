@@ -47,5 +47,26 @@ Durante la actividad reflexioné sobre mi estilo de liderazgo y obtuve como resu
 
 Me comprometo a tomar la iniciativa cuando sea necesario, escuchar las opiniones de mis compañeros, aportar ideas y promover la participación de todos para alcanzar los objetivos del equipo.
 
+----------------------------------------------------------------------------------------
+
+## 🤝 Misión 3: Trabajo en equipo
+
+📅 **Fecha**: 9 de diciembre de 2026
+
+## ¿Qué aprendí?
+
+Aprendí que el trabajo en equipo es fundamental para alcanzar objetivos comunes, ya que permite compartir conocimientos, ideas y habilidades entre los integrantes. También comprendí que todos los miembros tienen algo importante que aportar y que, cuando existe colaboración, comunicación y respeto, es más fácil superar las dificultades y cumplir con las actividades propuestas.
+
+Además, entendí que trabajar en equipo implica reconocer nuestras fortalezas y los aspectos personales que debemos mejorar para contribuir a un buen ambiente de trabajo.
+
+## ¿Cómo lo apliqué?
+
+Durante la actividad de clase asumí el rol de Desarrollador, por lo que reflexioné sobre la importancia de cumplir con las tareas asignadas por el scrum master, aportardo ideas y colaborando con los demás integrantes para alcanzar el objetivo del equipo. Comprendí que, aunque cada persona tenga una función diferente, todos debemos trabajar de manera coordinada y apoyarnos cuando se presentan dificultades.
+
+También reflexioné sobre las habilidades que puedo aportar a un equipo y los aspectos personales que necesito mejorar.
+
+
+
+
 
 
