@@ -156,6 +156,8 @@ También se presentó un cambio en la organización del equipo, porque uno de lo
 
 A través de esta actividad comprendí la importancia de ser flexible, mantener una buena comunicación y colaborar con los compañeros para afrontar los cambios durante el desarrollo de un proyecto.
 
+## ¿A qué me comprometo?
+Me comprometo a mantener una actitud de aprendizaje continuo, adaptarme a los cambios y fortalecer mis habilidades técnicas y personales. También procuraré asumir nuevos retos con responsabilidad, mejorar mi desempeño profesional y aplicar los aprendizajes adquiridos durante las siete misiones en mi etapa productiva.
 
 
 
