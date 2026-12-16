@@ -157,7 +157,18 @@ También se presentó un cambio en la organización del equipo, porque uno de lo
 A través de esta actividad comprendí la importancia de ser flexible, mantener una buena comunicación y colaborar con los compañeros para afrontar los cambios durante el desarrollo de un proyecto.
 
 ## ¿A qué me comprometo?
+
 Me comprometo a mantener una actitud de aprendizaje continuo, adaptarme a los cambios y fortalecer mis habilidades técnicas y personales. También procuraré asumir nuevos retos con responsabilidad, mejorar mi desempeño profesional y aplicar los aprendizajes adquiridos durante las siete misiones en mi etapa productiva.
+
+## Mi versión profesional
+
+Durante las actividades y la bitacora me mostro que se debe poner en práctica las siete habilidades trabajadas durante las misiones. Estas experiencias me permitiran reflexionar sobre mi desempeño, reconocer mis fortalezas y comprender los aspectos que debo seguir mejorando para desenvolverme adecuadamente en un entorno laboral.
+
+Aprendí que no basta con tener conocimientos técnicos, sino que también es importante actuar con ética, tener iniciativa, trabajar en equipo, comunicarse de manera efectiva, resolver problemas, manejar las emociones y adaptarse a diferentes situaciones.
+
+Considero que debo seguir fortaleciendo mi confianza para expresar mis ideas, mejorar mi comunicación y mantener la calma cuando me enfrento a situaciones de presión.
+
+Me llevo como aprendizaje que estas habilidades serán fundamentales durante mi etapa productiva, porque me ayudarán a asumir responsabilidades, colaborar con mis compañeros, afrontar nuevos retos y continuar creciendo tanto personal como profesionalmente.
 
 
 
