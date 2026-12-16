@@ -117,7 +117,7 @@ Me comprometo a mejorar mi capacidad para analizar y resolver problemas, procura
 
 -----
 
-## 🚀 Misión 6: Inteligencia emocional y trabajo en equipo
+## 🚀 Misión 6: Inteligencia emocional 
 
 📅 **Fecha**: 14 de diciembre de 2026
 
@@ -137,6 +137,24 @@ En la segunda actividad realizamos un juego de Jenga en el que, al retirar una p
 
 Me comprometo a fortalecer mi inteligencia emocional, aprender a controlar mis reacciones cuando se presenten dificultades y mantener una actitud positiva ante los retos. También procuraré escuchar a mis compañeros, respetar sus opiniones y colaborar con el equipo para encontrar soluciones.
 
+---------------------------------------------------------------------------------------------------
+## 🚀 Misión 7: Adaptabilidad 
+
+📅 **Fecha**: 15 de diciembre de 2026
+
+## ¿Qué aprendí?
+
+Aprendí que en el entorno laboral es importante adaptarse a los cambios, estar dispuesto a aprender nuevas tecnologías y mejorar continuamente nuestras habilidades. También comprendí que las siete habilidades trabajadas durante las misiones son fundamentales para desenvolverme adecuadamente en una empresa.
+
+Reconocí la importancia de la ética profesional, el liderazgo, el trabajo en equipo, la comunicación efectiva, la resolución de problemas, la inteligencia emocional y la adaptabilidad para afrontar diferentes situaciones laborales.
+
+## ¿Cómo lo apliqué?
+
+Durante la actividad trabajamos en grupo simulando el desarrollo de un proyecto de software para un cliente. Durante el ejercicio se presentaron diferentes cambios en los requisitos del proyecto, ya que el cliente modificaba algunas de sus solicitudes y debíamos adaptarnos a las nuevas indicaciones.
+
+También se presentó un cambio en la organización del equipo, porque uno de los integrantes debía pasar a otro grupo. Esto nos permitió comprender que en un proyecto pueden surgir cambios inesperados y que debemos tener disposición para reorganizarnos, adaptarnos a nuevas condiciones y continuar trabajando para cumplir con el objetivo.
+
+A través de esta actividad comprendí la importancia de ser flexible, mantener una buena comunicación y colaborar con los compañeros para afrontar los cambios durante el desarrollo de un proyecto.
 
 
 
