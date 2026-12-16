@@ -111,6 +111,11 @@ También participamos en una actividad grupal basada en completar unos dichos. P
 
 Esta actividad me permitió comprender que, para resolver una situación, es importante trabajar en equipo, comunicarse y llegar a acuerdos con otras personas.
 
+## ¿A qué me comprometo?
+
+Me comprometo a mejorar mi capacidad para analizar y resolver problemas, procurando identificar primero qué está causando la dificultad antes de buscar una solución. También escucharé las opiniones de los demás, compartiré mis ideas y mantendré una actitud colaborativa para encontrar alternativas que ayuden a resolver las situaciones que se presenten.
+
+
 
 
 
