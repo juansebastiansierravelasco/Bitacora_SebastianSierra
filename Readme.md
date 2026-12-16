@@ -9,13 +9,13 @@
 Registrar los aprendizajes, experiencias y compromisos personales
 adquiridos durante las 8 misiones de preparación para la etapa productiva.
 
----
+---------------------------------------------------------------------------------------------
 
 ## 🚀 Misión 1: Ética profesional
 
 📅 **Fecha:** 4 de diciembre de 2026
 
----
+----------------------------------------------------------------------------------------------
 ## ¿Qué aprendí?
 Aprendí que la ética profesional es fundamental en el entorno laboral, porque orienta nuestro comportamiento y la manera en que debemos actuar frente a diferentes situaciones. Comprendí la importancia de ser honesto, respetuoso y responsable con las tareas asignadas, cumplir con los compromisos adquiridos y actuar correctamente incluso cuando se presentan dificultades.
 
@@ -28,5 +28,20 @@ Relacioné estos principios con mi futura experiencia laboral, reconociendo que 
 ## ¿A qué me comprometo?
 
 Me comprometo a actuar con honestidad, respeto y responsabilidad durante mi etapa productiva, cumplir con las actividades asignadas y tomar decisiones teniendo en cuenta los principios éticos de la organización. También procuraré mantener una conducta profesional y comunicar cualquier situación que pueda representar un problema ético en el entorno laboral.
+
+---------------------------------------------------------------------------------------------------
+## 🚀 Misión 2: Liderazgo
+
+📅 **Fecha**: 7 de diciembre de 2026
+
+---------------------------------------------------------------------------------------------------
+## ¿Qué aprendí?
+
+Aprendí que el liderazgo no depende de tener un cargo o una autoridad dentro de un equipo, sino de tomar la iniciativa, orientar a los demás y contribuir al cumplimiento de un objetivo común. También comprendí que existen diferentes estilos de liderazgo y que el liderazgo democrático permite escuchar las opiniones de los integrantes y promover la participación de todos.
+
+## ¿Cómo lo apliqué?
+
+Durante la actividad reflexioné sobre mi estilo de liderazgo y obtuve como resultado un estilo democrático. Lo relacioné con una experiencia que tuve durante un proyecto de Ingeniería Electrónica, en el que trabajé junto con un compañero. Compartimos ideas, identificamos nuestras fortalezas y debilidades y nos apoyamos durante el desarrollo del proyecto. Gracias a la comunicación y al trabajo conjunto logramos completar una actividad complicada y nuestro director de proyecto quedó satisfecho con el resultado.
+
 
 
