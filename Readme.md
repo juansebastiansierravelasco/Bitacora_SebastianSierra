@@ -89,6 +89,29 @@ Esta experiencia me permitió darme cuenta de que no basta con conocer un tema, 
 ## ¿A qué me comprometo?
 Me comprometo a mejorar mi comunicación, expresar mis ideas con mayor claridad y confianza, escuchar atentamente a los demás y preguntar cuando tenga alguna duda. También procuraré tener paciencia al explicar un tema, utilizar ejemplos sencillos y asegurarme de que la otra persona haya comprendido la información.
 
+---------------------------------------------------------------------------------------------------
+
+## 🚀 Misión 5: Resolución de problemas
+
+📅 **Fecha**: 11 de diciembre de 2026
+
+## ¿Qué aprendí?
+
+Aprendí que en el entorno laboral pueden presentarse diferentes tipos de problemas y que es importante reconocer su origen para encontrar una solución adecuada. Durante la clase conocimos los tipos de resoluciones de problemas que puede haber en la vida laboral
+
+Comprendí que cada situación puede tener causas diferentes. Por ejemplo, algunos problemas surgen porque las personas tienen intereses distintos, otros por diferencias en sus valores, dificultades en la comunicación, problemas en la organización del trabajo o información incompleta o mal interpretada.
+
+También entendí que resolver un problema no consiste solamente en encontrar una respuesta, sino en analizar la situación, escuchar a los demás y buscar alternativas que permitan llegar a una solución.
+
+## ¿Cómo lo apliqué?
+
+Durante la clase realizamos una actividad en la que la profesora Monica presentaba diferentes ejemplos y debíamos identificar a qué tipo de problema correspondía cada situación. Esto me permitió analizar los casos y comprender mejor las características de cada tipo.
+
+También participamos en una actividad grupal basada en completar unos dichos. Para lograrlo, cada equipo tenía algunas palabras que necesitaban los otros grupos y, al mismo tiempo, necesitaba palabras que ellos tenían. Por eso, tuvimos que comunicarnos, intercambiar palabras y colaborar con los demás equipos para completar las frases.
+
+Esta actividad me permitió comprender que, para resolver una situación, es importante trabajar en equipo, comunicarse y llegar a acuerdos con otras personas.
+
+
 
 
 
