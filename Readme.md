@@ -86,6 +86,9 @@ Durante la actividad de clase tuve que explicarle un tema a una persona que no t
 
 Esta experiencia me permitió darme cuenta de que no basta con conocer un tema, también es importante saber explicarlo de acuerdo con los conocimientos de la otra persona. Por eso, comprendí que debo fortalecer mi capacidad para comunicar mis ideas de manera sencilla y ordenada.
 
+## ¿A qué me comprometo?
+Me comprometo a mejorar mi comunicación, expresar mis ideas con mayor claridad y confianza, escuchar atentamente a los demás y preguntar cuando tenga alguna duda. También procuraré tener paciencia al explicar un tema, utilizar ejemplos sencillos y asegurarme de que la otra persona haya comprendido la información.
+
 
 
 
