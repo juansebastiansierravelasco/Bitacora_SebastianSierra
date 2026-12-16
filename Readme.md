@@ -69,6 +69,23 @@ También reflexioné sobre las habilidades que puedo aportar a un equipo y los a
 
 Me comprometo a participar activamente en el equipo, aportar mis ideas y conocimientos como desarrollador, escuchar las opiniones de mis compañeros y brindarles apoyo cuando tengan alguna dificultad. También trabajaré en superar mi timidez para expresar mis ideas con mayor confianza y aprenderé a manejar mejor mis emociones cuando tengamos poco tiempo para terminar una actividad. Procuraré mantener la calma, comunicar las dificultades y buscar soluciones junto con el equipo para cumplir con los objetivos propuestos
 
+---------------------------------------------------------------------------------------------------
+
+## 💬 Misión 4: Comunicación eficaz
+📅 **Fecha**: 10 de diciembre de 2026
+
+### ¿Qué aprendí?
+
+Aprendí que la comunicación eficaz es fundamental en el entorno laboral, porque permite transmitir ideas, compartir información y evitar malentendidos. También comprendí que no todas las personas tienen los mismos conocimientos, por lo que es importante adaptar nuestra manera de comunicarnos según con quién estemos hablando, utilizando palabras sencillas y evitando términos técnicos que puedan dificultar la comprensión. De esta manera, podemos explicar un tema de forma clara para que la otra persona pueda entenderlo fácilmente.
+
+Además, entendí que escuchar con atención, expresarse con claridad y mantener una comunicación respetuosa facilita el trabajo en equipo y permite comprender mejor las necesidades de los demás.
+
+## ¿Cómo lo apliqué?
+
+Durante la actividad de clase tuve que explicarle un tema a una persona que no tenía conocimientos previos sobre él. Al principio, me resultó difícil encontrar las palabras adecuadas para transmitir la información de una manera sencilla. Aunque la persona logró comprender algunas partes de mi explicación, reconocí que pude haber sido más claro y utilizar palabras y ejemplos más comprensibles que facilitaran su aprendizaje.
+
+Esta experiencia me permitió darme cuenta de que no basta con conocer un tema, también es importante saber explicarlo de acuerdo con los conocimientos de la otra persona. Por eso, comprendí que debo fortalecer mi capacidad para comunicar mis ideas de manera sencilla y ordenada.
+
 
 
 
