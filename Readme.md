@@ -25,4 +25,8 @@ También entendí que, como futuro desarrollador de software, debo tener present
 
 Relacioné estos principios con mi futura experiencia laboral, reconociendo que mis acciones y decisiones pueden afectar tanto a la empresa como a mis compañeros y usuarios. Reflexioné sobre la importancia de proteger la información a la que pueda tener acceso, respetar las normas de la organización y actuar con honestidad en el desarrollo de mis actividades.
 
+## ¿A qué me comprometo?
+
+Me comprometo a actuar con honestidad, respeto y responsabilidad durante mi etapa productiva, cumplir con las actividades asignadas y tomar decisiones teniendo en cuenta los principios éticos de la organización. También procuraré mantener una conducta profesional y comunicar cualquier situación que pueda representar un problema ético en el entorno laboral.
+
 
