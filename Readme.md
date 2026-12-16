@@ -133,6 +133,10 @@ Durante la clase realizamos dos actividades grupales. En la primera, debíamos c
 
 En la segunda actividad realizamos un juego de Jenga en el que, al retirar una pieza, debíamos responder preguntas o hablar sobre diferentes situaciones relacionadas con la inteligencia emocional. Esta actividad nos permitió reflexionar sobre cómo podemos reaccionar ante distintas circunstancias y la importancia de reconocer y controlar nuestras emociones.
 
+## ¿A qué me comprometo?
+
+Me comprometo a fortalecer mi inteligencia emocional, aprender a controlar mis reacciones cuando se presenten dificultades y mantener una actitud positiva ante los retos. También procuraré escuchar a mis compañeros, respetar sus opiniones y colaborar con el equipo para encontrar soluciones.
+
 
 
 
