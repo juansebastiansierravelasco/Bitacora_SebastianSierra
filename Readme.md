@@ -115,6 +115,23 @@ Esta actividad me permitió comprender que, para resolver una situación, es imp
 
 Me comprometo a mejorar mi capacidad para analizar y resolver problemas, procurando identificar primero qué está causando la dificultad antes de buscar una solución. También escucharé las opiniones de los demás, compartiré mis ideas y mantendré una actitud colaborativa para encontrar alternativas que ayuden a resolver las situaciones que se presenten.
 
+-----
+
+## 🚀 Misión 6: Inteligencia emocional y trabajo en equipo
+
+📅 **Fecha**: 14 de diciembre de 2026
+
+## ¿Qué aprendí?
+
+Aprendí que la inteligencia emocional es importante en el entorno laboral porque nos ayuda a reconocer y manejar nuestras emociones ante diferentes situaciones. También comprendí que es necesario mantener la calma cuando se presentan dificultades, escuchar a los demás y buscar soluciones sin dejar que las emociones afecten el trabajo en equipo.
+
+Además, entendí que para alcanzar un objetivo en grupo es importante comunicarnos, compartir ideas, colaborar y tener en cuenta las opiniones de los demás.
+
+## ¿Cómo lo apliqué?
+
+Durante la clase realizamos dos actividades grupales. En la primera, debíamos construir una herramienta utilizando palitos de pincho, hilo y un aro pequeño para transportar pelotas de ping-pong hasta el otro lado sin que tocaran el suelo y sin manipularlas directamente con las manos. Para conseguirlo, tuvimos que organizarnos, compartir ideas y colaborar en la construcción de la estructura.
+
+En la segunda actividad realizamos un juego de Jenga en el que, al retirar una pieza, debíamos responder preguntas o hablar sobre diferentes situaciones relacionadas con la inteligencia emocional. Esta actividad nos permitió reflexionar sobre cómo podemos reaccionar ante distintas circunstancias y la importancia de reconocer y controlar nuestras emociones.
 
 
 
